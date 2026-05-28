@@ -1,0 +1,6 @@
+{
+  "name": "VNPAY-ĐIỀU PHỐI XE",
+  "description": "Hệ thống quản lý điều phối xe VNPAY tích hợp SLA, tự động chấm điểm ưu tiên, kiểm tra trùng lịch và bản đồ tính KM tự động.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
